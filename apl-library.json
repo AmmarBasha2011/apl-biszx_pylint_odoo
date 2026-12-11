@@ -1,0 +1,20 @@
+{
+  "name": "biszx_pylint_odoo",
+  "package": "biszx-pylint-odoo",
+  "version": "1.0.0",
+  "title": "مكتبة biszx_pylint_odoo للغة APL",
+  "description": "مكتبة biszx_pylint_odoo للغة APL. كلمات عربية للغة APL تلف حزمة biszx_pylint_odoo.",
+  "entry": "biszx_pylint_odoo_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "biszx-pylint-odoo"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "biszx_pylint_odoo"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-biszx_pylint_odoo"
+}
